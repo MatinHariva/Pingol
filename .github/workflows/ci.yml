@@ -1,0 +1,16 @@
+name: Windows verification
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: microsoft/setup-msbuild@v2
+      - name: Check credits, rebuild and test
+        shell: pwsh
+        run: ./Build.ps1

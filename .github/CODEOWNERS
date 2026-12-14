@@ -1,0 +1,15 @@
+# Proposed reviews for the canonical project
+* @MatinHariva
+/.github/ @MatinHariva
+/Properties/ @MatinHariva
+/Installer/ @MatinHariva
+/Resources/ @MatinHariva
+/Fonts/ @MatinHariva
+/Locales/ @MatinHariva
+/LICENSE @MatinHariva
+/NOTICE @MatinHariva
+/*.md @MatinHariva
+/Updates.cs @MatinHariva
+/Program.cs @MatinHariva
+/Monitoring.cs @MatinHariva
+/TrayDigits.cs @MatinHariva

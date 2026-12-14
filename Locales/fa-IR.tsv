@@ -1,0 +1,308 @@
+About	درباره
+Above 1000 ms, the tray shows 1000+ in the high range color.	بیش از ۱۰۰۰ میلی‌ثانیه با رنگ بازهٔ بالا و نشان ‎1000+‎ نمایش داده می‌شود.
+Adaptive	تطبیقی
+Add destination	افزودن مقصد
+Alerts	هشدارها
+Always on top	همیشه روی سایر پنجره‌ها
+Appearance	ظاهر
+Appearance saved	ظاهر ذخیره شد
+Apply	اعمال
+At sign-in	هنگام ورود
+Automatic contrast	کنتراست خودکار
+Availability	دسترسی
+Average	میانگین
+Background opacity	کدری پس‌زمینه
+Background transparency	شفافیت پس‌زمینه
+Banner	اعلان
+Bold	ضخیم
+Both	هر دو
+Brand accent	رنگ اصلی
+Cancel	انصراف
+Check for Updates	بررسی به‌روزرسانی
+Check limits.	مقادیر را بررسی کنید.
+Checking…	در حال بررسی…
+Choose a local PCM WAV under 8 MB.	فایل صوتی PCM WAV کوچک‌تر از ۸ مگابایت را از رایانه انتخاب کنید.
+Choose a swatch to set the numeral color. Range colors are in Settings.	برای تغییر رنگ اعداد روی نمونه بزنید. رنگ بازه‌ها در تنظیمات است.
+Choose a valid date range.	بازهٔ زمانی درستی انتخاب کنید.
+Choose a WAV sound	انتخاب صدای WAV
+Choose alert sound	انتخاب صدای هشدار
+Choose another primary first.	ابتدا مقصد اصلی دیگری انتخاب کنید.
+Choose WAV	انتخاب صدا
+Classic Color	رنگ کلاسیک
+Clear	پاک کردن
+Clear the session statistics and chart?	آمار و نمودار این نشست پاک شود؟
+Click through widget	عبور کلیک از ویجت
+Color	رنگ
+Color Dot	نقطهٔ رنگی
+Colors & type	رنگ و قلم
+Connected	متصل
+Connection lost	قطع ارتباط
+Connection restored	اتصال دوباره
+Connections	اتصال‌ها
+Consecutive failures	خطاهای پیاپی
+Contacts GitHub for public release information.	برای دریافت اطلاعات نسخه‌ها به گیت‌هاب متصل می‌شود.
+Contributors	مشارکت‌کنندگان
+Cooldown · s	فاصلهٔ هشدارها · ثانیه
+Could not export this file.	ذخیرهٔ فایل امکان‌پذیر نیست.
+Could not save preferences.	ذخیرهٔ تنظیمات انجام نشد.
+Created by	سازندگان
+Created on 13 December 2026	تاریخ ساخت ۱۳ دسامبر ۲۰۲۶
+Credits	سازندگان
+Current latency	تأخیر فعلی
+Custom	سفارشی
+Custom dates	انتخاب تاریخ
+Dark	تیره
+Default Traffic Light	پیش‌فرض
+Delete all local measurement history?	همهٔ سوابق ذخیره‌شده روی این رایانه پاک شود؟
+Desktop widget	ویجت دسکتاپ
+Destination	مقصد
+Display name	نام نمایشی
+Dot size	اندازهٔ نقطه
+Downtime	زمان قطعی
+Duplicate address	نشانی تکراری
+Duration · s	مدت · ثانیه
+Duration applies to latency, loss and jitter. Failures count missed replies.	مدت برای تأخیر، اتلاف و نوسان است. خطاها تعداد پاسخ‌های ازدست‌رفته‌اند.
+Dynamic Island	جزیرهٔ پویا
+Edit	ویرایش
+Edit destination	ویرایش مقصد
+End focus	پایان تمرکز
+End of first range	پایان بازهٔ اول
+End of second range	پایان بازهٔ دوم
+End unknown	پایان نامشخص
+Enter a name and a unique, valid address.	نام و نشانی معتبری وارد کنید که تکراری نباشد.
+Enter an IPv4 or IPv6 address.	یک نشانی IPv4 یا IPv6 وارد کنید.
+Enter two increasing limits from 0 to 999.	دو عدد صعودی از ۰ تا ۹۹۹ وارد کنید.
+Events	رویدادها
+Every value belongs to one range.	هر مقدار فقط در یک بازه قرار می‌گیرد.
+Exit Pingol	خروج
+Export all	همهٔ مقصدها
+Export complete.	فایل ذخیره شد.
+Export CSV	خروجی CSV
+Export uses this date range and tab. Availability excludes unknown replies.	خروجی از همین بازه است. وضعیت نامشخص در دسترسی محاسبه نمی‌شود.
+Fluid Motion Effects	جلوه‌های حرکتی روان
+Focus	تمرکز
+Focus · 30 min	تمرکز برای ۳۰ دقیقه
+Focus mode	حالت تمرکز
+Focus off	تمرکز خاموش
+Focus on	تمرکز روشن
+Follows Windows animation preferences when enabled.	نمایش حرکت تابع تنظیمات ویندوز است.
+From	از
+Gaming	بازی
+General Internet	کاربری عمومی
+Good	خوب
+Graph	نمودار
+Graph ceiling	سقف نمودار
+Hex color	کد رنگ
+Hide dashboard	پنهان کردن پنجره
+Hide widget	پنهان کردن ویجت
+High	زیاد
+High jitter	نوسان زیاد
+High latency	تأخیر زیاد
+History	تاریخچه
+History could not be read.	خواندن تاریخچه امکان‌پذیر نیست.
+History stays on this computer. Shorter retention removes older files.	داده‌ها فقط روی این رایانه ذخیره می‌شوند. کاهش مدت نگهداری، سوابق قدیمی را پاک می‌کند.
+Include rolling jitter on the widget.	نوسان اخیر در ویجت نمایش داده شود.
+Installed	نسخهٔ نصب‌شده
+Interface	رابط کاربری
+Interval	فاصلهٔ سنجش
+IP address or hostname	نشانی IP یا نام میزبان
+IPv4 or IPv6 address	نشانی IPv4 یا IPv6
+Island & graph background	پس‌زمینهٔ جزیره و نمودار
+Island and graph background	پس‌زمینهٔ جزیره و نمودار
+Jitter	نوسان تأخیر
+Jitter above · ms	حد نوسان · میلی‌ثانیه
+Jitter window	بازهٔ نوسان
+Keep one destination active.	دست‌کم یک مقصد باید فعال بماند.
+Language	زبان
+Last 24 hours	۲۴ ساعت اخیر
+Last 30 days	۳۰ روز اخیر
+Last 5 minutes	۵ دقیقهٔ اخیر
+Last 7 days	۷ روز اخیر
+Last hour	یک ساعت اخیر
+Latency	تأخیر
+Latency · ms	تأخیر · میلی‌ثانیه
+Latency above · ms	حد تأخیر · میلی‌ثانیه
+Latency history	تاریخچهٔ تأخیر
+Latency normal	بازگشت تأخیر به حد عادی
+Latency range	بازهٔ تأخیر
+Latency Thresholds	آستانه‌های تأخیر
+Latest	آخرین
+Latest probes	آخرین سنجش‌ها
+Light	روشن
+Limit of 24 destinations.	حداکثر ۲۴ مقصد مجاز است.
+Loading history…	در حال خواندن تاریخچه…
+Local gateway	دروازهٔ محلی
+Local storage unavailable.	فضای ذخیره‌سازی در دسترس نیست.
+Lock position	قفل موقعیت
+Longest	طولانی‌ترین
+Loss	اتلاف
+Loss above · %	حد اتلاف · درصد
+Lost	ازدست‌رفته
+Maintainers	نگهدارندگان
+Maximum	بیشینه
+Mean per time bin	میانگین هر بازه
+Medium	متوسط
+Minimize	کوچک کردن
+Minimum	کمینه
+MIT license	مجوز MIT
+MIT license · EFLFE	مجوز MIT · EFLFE
+Moderate	متوسط
+Monitoring	پایش
+Move down	پایین
+Move up	بالا
+Network monitoring, refined.	پایش شبکه با دقت و سادگی
+Network Statistics	آمار شبکه
+Next	بعدی
+No additional credits in Version 01.	نسخهٔ ۰۱ همکار دیگری ندارد.
+No alerts in this session.	در این نشست هشداری ثبت نشده است.
+No confirmed outages	قطعی تأییدشده‌ای وجود ندارد
+No measurements in this range	سنجشی در این بازه ثبت نشده است
+No network	قطع شبکهٔ محلی
+No public release available	نسخهٔ عمومی در دسترس نیست
+No release notes available.	یادداشتی برای این نسخه وجود ندارد.
+No sound	بی‌صدا
+Notification log	سوابق هشدار
+Notifications	اعلان‌ها
+Number of recent probes	تعداد سنجش‌های اخیر
+Numbers	عدد
+Numeral weight	ضخامت اعداد
+Off	خاموش
+Official source repository	مخزن رسمی کد
+Offline	قطع
+Open official release	باز کردن صفحهٔ رسمی نسخه
+Open Pingol	باز کردن پینگول
+Open widget	باز کردن ویجت
+Open-source licenses	مجوزهای متن‌باز
+Open-source software — MIT License.	نرم‌افزار متن‌باز با مجوز MIT
+Original project	پروژهٔ اصلی
+Outages	قطعی‌ها
+Outline	حاشیه
+Overrides basic alerts for this host	جایگزین هشدارهای سادهٔ این مقصد می‌شود
+Overview	نمای کلی
+Packet loss	اتلاف بسته
+Pause monitoring	توقف پایش
+Paused	متوقف
+Pick color…	انتخاب رنگ…
+Ping resumed	پاسخ‌گویی از سر گرفته شد
+Ping timed out	مهلت پاسخ تمام شد
+Ping timeout	پایان مهلت پاسخ
+Poll interval	فاصلهٔ سنجش
+Preferences	ترجیحات
+Preset	الگو
+Preview	پیش‌نمایش
+Previous	قبلی
+Primary	اصلی
+Quiet alerts in Pingol	بی‌صدا کردن هشدارهای پینگول
+Range	بازه
+Rate limited. Try later.	سقف درخواست‌ها پر شده است. بعداً امتحان کنید.
+Received	دریافتی
+Recent alerts	هشدارهای اخیر
+Recovered	وصل شد
+Regular	معمولی
+Remove	حذف
+Remove saved records outside this period?	سوابق قدیمی‌تر از این بازه پاک شوند؟
+Remove this destination?	این مقصد حذف شود؟
+Reply received	پاسخ دریافت شد
+Reset defaults	بازنشانی
+Reset monitoring, appearance, widget and alerts? Your startup choice will be kept.	پایش، ظاهر، ویجت و هشدارها بازنشانی شوند؟ تنظیم اجرای خودکار حفظ می‌شود.
+Reset position	موقعیت اولیه
+Reset statistics	پاک‌سازی
+Reset stats	پاک‌سازی
+Reset to HARIVA Defaults	ظاهر پیش‌فرض هاریوا
+Response distribution	توزیع پاسخ‌ها
+Resume monitoring	ادامهٔ پایش
+Retention	مدت نگهداری
+Review and apply	بررسی و اعمال
+Right-click for the default sound.	برای صدای پیش‌فرض راست‌کلیک کنید.
+Rolling jitter	نوسان اخیر
+RTT variation · ms	نوسان زمان رفت‌وبرگشت · میلی‌ثانیه
+Sample values	مقادیر نمونه
+Save	ذخیره
+Saved	ذخیره شد
+Select	انتخاب
+Select Both to keep the tray available for controls.	برای دسترسی به کنترل‌ها گزینهٔ «هر دو» را انتخاب کنید.
+Selected	انتخاب‌شده
+Sent	ارسالی
+Session only	فقط این نشست
+Session only keeps the latest 36,000 probes per destination in memory.	در حالت نشست، فقط ۳۶ هزار سنجش اخیر هر مقصد در حافظه می‌ماند.
+Settings	تنظیمات
+Show details above the tray on hover.	با نگه داشتن نشانگر روی آیکون، جزئیات را ببینید.
+Show elapsed seconds when offline	نمایش ثانیه‌های سپری‌شده از زمان قطعی
+Show graph	نمایش نمودار
+Show latency on	نمایش تأخیر در
+Show offline seconds	نمایش مدت قطعی
+Show small graph	نمایش نمودار کوچک
+Show target	نمایش مقصد
+Show target host	نمایش میزبان
+Show widget	نمایش ویجت
+Simulated	شبیه‌سازی
+Simulation	شبیه‌سازی
+Smart alerts	هشدارهای هوشمند
+Smart tooltip	راهنمای هوشمند
+Sound	صدا
+Source repository	مخزن کد
+Start minimized to system tray	شروع در ناحیهٔ اعلان
+Start Pingol automatically with Windows	اجرای خودکار پینگول با ویندوز
+System	سیستم
+Target host	میزبان
+Target IP address	نشانی مقصد
+Target saved	مقصد ذخیره شد
+Theme	پوسته
+Thresholds	آستانه‌ها
+Thresholds saved	آستانه‌ها ذخیره شدند
+Through	تا
+Timed out	بی‌پاسخ
+To	تا
+Transparent Numbers	اعداد شفاف
+Transparent numbers use a fine outline for contrast.	برای خوانایی بهتر، اعداد شفاف حاشیه‌ای ظریف دارند.
+Tray	ناحیهٔ اعلان
+Tray indicator	نشانگر ناحیهٔ اعلان
+Tray only	فقط ناحیهٔ اعلان
+Two or more consecutive failures confirm an outage for this host.	دست‌کم دو خطای پیاپی، قطعی این مقصد را تأیید می‌کند.
+Unable to reach GitHub	اتصال به گیت‌هاب برقرار نشد
+Unconfirmed end	پایان نامشخص
+Unknown	نامشخص
+Unreachable	دسترسی نیست
+Unrecognized release	نسخهٔ ناشناخته
+Until turned off	تا خاموش کردن
+Up to date	به‌روز است
+Update available	نسخهٔ تازه موجود است
+Update developers	توسعه‌دهندگان به‌روزرسانی
+Use color	استفاده از رنگ
+Use the tray to turn this off.	از ناحیهٔ اعلان می‌توانید این گزینه را خاموش کنید.
+Use two increasing limits from 0 to 999.	دو مقدار صعودی از ۰ تا ۹۹۹ وارد کنید.
+View history	تاریخچه
+Waiting	در انتظار
+Waiting for a reply	در انتظار پاسخ
+Waiting for probes	در انتظار سنجش
+Weekly release check	بررسی هفتگی نسخه‌ها
+Widget	ویجت
+Widget jitter	نوسان در ویجت
+Widget only	فقط ویجت
+Widget width	عرض ویجت
+Windows banners	اعلان‌های ویندوز
+30 min	۳۰ دقیقه
+1 hour	۱ ساعت
+2 hours	۲ ساعت
+24 hours	۲۴ ساعت
+7 days	۷ روز
+30 days	۳۰ روز
+90 days	۹۰ روز
+Based on the original PingoMeter project by EFLFE (2017).	بر پایهٔ پروژهٔ اصلی ‎PingoMeter‎ اثر ‎EFLFE‎ در سال ۲۰۱۷
+Good numerals	رنگ اعداد بازهٔ خوب
+Medium numerals	رنگ اعداد بازهٔ متوسط
+High numerals	رنگ اعداد بازهٔ زیاد
+Offline numerals	رنگ اعداد هنگام قطعی
+Right-click to remove	برای حذف راست‌کلیک کنید
+Unable to play alert sound	پخش صدای هشدار انجام نشد
+
+Source	کد اصلی
+Based on PingoMeter by EFLFE (2017).	بر پایهٔ ‎PingoMeter‎ اثر ‎EFLFE‎ ‏(۲۰۱۷)
+
+Glass finish	جلوهٔ شیشه‌ای
+Offline seconds	مدت قطعی به ثانیه
+
+Glass	شیشه‌ای
+Background	پس‌زمینه
+Glass, island & graph	شیشه، جزیره و نمودار
+Glass intensity	شدت جلوهٔ شیشه‌ای

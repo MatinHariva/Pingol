@@ -1,0 +1,6 @@
+# Keep exact upstream text and bundled assets byte-for-byte on checkout.
+LICENSE -text
+Fonts/*-OFL.txt -text
+*.ttf binary
+*.png binary
+*.ico binary
